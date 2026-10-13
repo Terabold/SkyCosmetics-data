@@ -1,0 +1,38 @@
+name: Build supplement
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["curated/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Download the NEU repo
+        run: curl -fsSL -o neu.zip https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO/archive/refs/heads/master.zip
+      - name: Build v1/supplement.json
+        run: python scripts/build_supplement.py --neu neu.zip --root .
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v1/supplement.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update published skins"
+          git push

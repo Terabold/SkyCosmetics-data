@@ -265,8 +265,11 @@ def main():
     items = get_json(API + "/resources/skyblock/items", args.offline, "items.json")["items"]
     first = get_json(API + "/skyblock/auctions?page=0", args.offline, "ah0.json")
     auctions = list(first["auctions"])
-    for page in range(1, int(first.get("totalPages", 1))):
-        auctions += get_json(API + "/skyblock/auctions?page=%d" % page, args.offline, "ah%d.json" % page)["auctions"]
+    for page in range(1, min(int(first.get("totalPages", 1)), 200)):
+        try:
+            auctions += get_json(API + "/skyblock/auctions?page=%d" % page, args.offline, "ah%d.json" % page)["auctions"]
+        except Exception as e:  # auctions end while we read, so the last pages can vanish: use what was read
+            print("auction page %d skipped: %s" % (page, e))
         if not args.offline: time.sleep(0.25)
 
     def curated(name):

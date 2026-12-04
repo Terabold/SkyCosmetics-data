@@ -99,6 +99,14 @@
    "use": "HELMET",
    "swappable": 0
   },
+  "PET_SKIN_SNAIL_DECORATED_SHELL": {
+   "name": "Decorated Shell Snail Skin",
+   "color": "#AA00AA",
+   "kind": "PET_SKIN",
+   "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5NTUzNDMyODI5OCwKICAicHJvZmlsZUlkIiA6ICJiODU0NWMxMDlhZjE0ZGRjYmY4ZjhmZjg4ZTU2NzI4OSIsCiAgInByb2ZpbGVOYW1lIiA6ICJQdGFrb3B5c2tDWiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zOGY2YjJiODgzZGMyYWFjYzU4NzQyZTU0MjczOGM3MGRmYjIyZDFiZmIzNzk2OTQzZTQ4YTJhNWQzYzI2YTAxIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+   "use": "HELMET",
+   "swappable": 0
+  },
   "PET_SKIN_WOLF_HENZO_DOGGO": {
    "name": "Henzo Doggo Wolf Skin",
    "color": "#FF5555",
@@ -1312,5 +1320,5 @@
    ]
   }
  },
- "generatedAt": 1791929050849
+ "generatedAt": 1796364719683
 }

@@ -243,6 +243,14 @@
    "use": "HELMET",
    "swappable": 0
   },
+  "SNOWGLOBE_GREENHOUSE_SKIN": {
+   "name": "Snowglobe Greenhouse Skin",
+   "color": "#FFAA00",
+   "kind": "SKIN",
+   "texture": "ewogICJ0aW1lc3RhbXAiIDogMTc5Njg1Njk0OTY4NiwKICAicHJvZmlsZUlkIiA6ICI4ZGQ5OWEzMDEwMDA0NTRiYmYwNGU5Mjk3NGIzYWNmMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJQeXIwdGVjaG5payIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9lZWNhNjY4NTllNzBmZGJmOWM5MmM0NTNjYTY2Y2MyMjUyYTYxMjJlYjM5NTUzZWQ3MmU2ZmViZjU3MDFjNzUyIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0=",
+   "use": "HELMET",
+   "swappable": 0
+  },
   "WISP_SPIRIT_BEACH": {
    "name": "Wisp Spirit Skin (Beach)",
    "color": "#FFAA00",
@@ -1312,5 +1320,5 @@
    ]
   }
  },
- "generatedAt": 1796481242197
+ "generatedAt": 1796948717020
 }
